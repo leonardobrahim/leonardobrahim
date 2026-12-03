@@ -1,44 +1,53 @@
-# Olá, eu sou Leonardo Brahim! 👋
+# Olá, eu sou Leonardo Brahim 👋
 
-## Sobre Mim
+**Desenvolvimento Front-end & Análise de Dados** | Ciência da Computação @ [CIn-UFPE](https://portal.cin.ufpe.br/)
 
-🎓 Atualmente, estou estudando Ciência da Computação no [**Centro de informática**](https://portal.cin.ufpe.br/) da [**Universidade Federal de Pernambuco**](https://www.ufpe.br/).  
+Graduando em Ciência da Computação pela Universidade Federal de Pernambuco (UFPE) com 2 anos de experiência no setor público ([SEPLAG-PE](https://www.seplag.pe.gov.br/)), atuando no desenvolvimento de interfaces web, aplicações com IA (RAG) e dashboards de Business Intelligence (Power BI e QlikView).
 
-💼 Sou Desenvolvedor de Software com experiência em **Front-End**.  
+- 🌐 **Portfólio:** [leonardo-brahim-portfolio.vercel.app](https://leonardo-brahim-portfolio.vercel.app/)
+- 💼 **LinkedIn:** [linkedin.com/in/leonardobrahim](https://www.linkedin.com/in/leonardobrahim)
+- 📫 **E-mail:** [contato.leonardobrahim@gmail.com](mailto:contato.leonardobrahim@gmail.com)
+- 📍 **Localização:** Recife, PE - Brasil
 
-🌱 No momento, estou aprendendo **React JS/React Native**.  
-
-📫 Como me encontrar: **[\[contato.leonardobrahim@gmail.com\]](https://gmail.com) | [\[linkedin\]](https://www.linkedin.com/in/leonardo-brahim-tavares-837848208/)**.
+---
 
 ## 💡 Projetos em Destaque
 
-![Portifólio](https://media.licdn.com/dms/image/D4D22AQH97C8ysbra5w/feedshare-shrink_800/0/1680536412122?e=1724284800&v=beta&t=OxaP7APEeKYmJjyb3OMYWzi0LA9VNsK0k4Fmgb2_ndU)
-- [**Portifólio**](https://leonardobrahim.github.io/portfolio-leonardobrahim/): Portifólio criado para demonstrar com projetos minhas habilidades e ambições futuras.
+- **[Mapa da Eficiência PE](https://mapa-eficiencia-pe.vercel.app/)** ([Código](https://github.com/leonardobrahim/mapa-eficiencia-pe))
+  Análise estatística e dashboard interativo da eficiência dos gastos públicos em educação nos municípios de Pernambuco (2019–2025), cruzando dados do SICONFI, IDEB/INEP e IBGE.
 
-## 🚀 Minhas Habilidades
+- **[Dengo 3D Lab](https://dengo3dlab.vercel.app/)**
+  Plataforma de e-commerce e gestão (ERP/Painel Admin) para impressão 3D com React 19, TypeScript, Tailwind CSS, Zustand e gráficos em Recharts.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+- **[Relatório de Gestão SEPLAG-PE (RAG)](https://relatoriodegestao.seplag.pe.gov.br/)**
+  Portal institucional desenvolvido durante o estágio na SEPLAG-PE, integrando indicadores de gestão pública e assistente inteligente com arquitetura RAG (Retrieval-Augmented Generation).
 
+- **[Study App](https://study-platform-wheat.vercel.app/)** ([Código](https://github.com/leonardobrahim/study-platform))
+  Plataforma full-stack de organização acadêmica com React, TypeScript, Python/FastAPI, SQLAlchemy, PostgreSQL e autenticação JWT.
 
-## 📈 Minhas Estatísticas no GitHub
+---
 
-[![card](https://github-readme-stats.vercel.app/api?username=leonardobrahim&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
+## 🛠️ Stack & Ferramentas
 
-[![leonardobrahim](https://github-readme-stats.vercel.app/api/top-langs/?username=leonardobrahim&hide=html&layout=compact&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
+**Front-end & Mobile**
+![React](https://img.shields.io/badge/React-0d0e11?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-0d0e11?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d0e11?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![React Native](https://img.shields.io/badge/React_Native-0d0e11?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0d0e11?style=for-the-badge&logo=tailwind-css&logoColor=38BDF8)
+![Vite](https://img.shields.io/badge/Vite-0d0e11?style=for-the-badge&logo=vite&logoColor=646CFF)
+
+**Back-end, Dados & BI**
+![Python](https://img.shields.io/badge/Python-0d0e11?style=for-the-badge&logo=python&logoColor=3776AB)
+![FastAPI](https://img.shields.io/badge/FastAPI-0d0e11?style=for-the-badge&logo=fastapi&logoColor=009688)
+![Node.js](https://img.shields.io/badge/Node.js-0d0e11?style=for-the-badge&logo=node.js&logoColor=339933)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d0e11?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![Supabase](https://img.shields.io/badge/Supabase-0d0e11?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
+![Power BI](https://img.shields.io/badge/Power_BI-0d0e11?style=for-the-badge&logo=powerbi&logoColor=F2C811)
+![Git](https://img.shields.io/badge/Git-0d0e11?style=for-the-badge&logo=git&logoColor=F05032)
+
+---
 
 ## 📊 Minhas Contribuições
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=leonardobrahim&theme=radical&hide_border=true)](https://git.io/streak-stats)
-
-## 📫 Contato
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonardo-brahim-tavares-837848208/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contato.leonardobrahim@gmail.com)
-
