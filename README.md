@@ -29,7 +29,8 @@ Graduando em Ciência da Computação pela Universidade Federal de Pernambuco (U
 
 ## 🛠️ Stack & Ferramentas
 
-**Front-end & Mobile**
+**Front-end & Mobile**  
+
 ![React](https://img.shields.io/badge/React-0d0e11?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-0d0e11?style=for-the-badge&logo=typescript&logoColor=3178C6)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0d0e11?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
@@ -37,7 +38,8 @@ Graduando em Ciência da Computação pela Universidade Federal de Pernambuco (U
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0d0e11?style=for-the-badge&logo=tailwind-css&logoColor=38BDF8)
 ![Vite](https://img.shields.io/badge/Vite-0d0e11?style=for-the-badge&logo=vite&logoColor=646CFF)
 
-**Back-end, Dados & BI**
+**Back-end, Dados & BI**  
+
 ![Python](https://img.shields.io/badge/Python-0d0e11?style=for-the-badge&logo=python&logoColor=3776AB)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0d0e11?style=for-the-badge&logo=fastapi&logoColor=009688)
 ![Node.js](https://img.shields.io/badge/Node.js-0d0e11?style=for-the-badge&logo=node.js&logoColor=339933)
